@@ -2,7 +2,7 @@
 tratamento usado na voz da ElevenLabs (EQ quente, de-ess, compressor, ambiente curto). Tempos de palavra vêm do
 próprio TTS (WordBoundary), então não precisa de whisper.
 
-uso: python3 ferramentas/voz.py <frases.txt> <saida_dir> [--voz pt-BR-ThalitaMultilingualNeural] [--rate +6%] [--pausa 0.35] [--offset 0.4]
+uso: python3 ferramentas/voz.py <frases.txt> <saida_dir> [--voz pt-BR-FranciscaNeural] [--rate -6] [--pausa 0.32] [--offset 0.4]
   frases.txt: uma frase por linha (o índice da linha = índice da frase usado pela cena).
 gera em <saida_dir>: voz.wav (48 kHz mono, tratada), frases.json {dur, frases:[{i,txt,t0,t1}]}, words.json [{w,t0,t1,f}]
 Pausa extra depois de uma frase: termine a linha com ' ||0.8' (segundos).

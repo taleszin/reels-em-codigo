@@ -52,5 +52,5 @@ São 41 palavras.
 - `python3 tools/texto.py`: gera narracao.txt.
 - `python3 tools/narra.py`: gera a voz Piper e os tempos das palavras (proporcionais ao tamanho da palavra).
 - `node src/render.js sheet build/x.jpg 1.0 3.0 …`: folha de contato rápida.
-- `tools/montar.sh saida.mp4`: mix, render e mux a −14 LUFS, tudo pela fila `../pesado.sh`.
+- `tools/montar.sh saida.mp4`: mix, render e mux a −14 LUFS, tudo pela fila `../../ferramentas/pesado.sh`.
 - **Voz final:** gravar a ElevenLabs, salvar em build/voz.wav, reajustar os tempos em `src/frases.json` e `src/words.json` e rodar `montar.sh` de novo.

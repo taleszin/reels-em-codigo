@@ -2,7 +2,7 @@
 de 15x16 px (~1/60 da tela cada, área de ~0,5% a 2% conta como "elemento grande" se somar vários vizinhos),
 e conta, por bloco, quantas inversões claro->escuro->claro com variação > 10% de luminância acontecem em
 qualquer janela de 1 s. Também mede a variação de brilho médio da tela inteira quadro a quadro.
-uso: python3 tools/flicker.py video.mp4"""
+uso: python3 ferramentas/flicker.py video.mp4"""
 import subprocess, sys, numpy as np
 W, H = 90, 160
 raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-threads', '2', '-i', sys.argv[1], '-vf', f'scale={W}:{H}:flags=area,format=gray', '-f', 'rawvideo', '-'], capture_output=True).stdout
