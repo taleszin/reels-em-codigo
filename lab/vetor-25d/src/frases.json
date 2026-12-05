@@ -1,0 +1,31 @@
+{
+ "dur": 16.694125,
+ "estimado": false,
+ "voz": "pt-BR-FranciscaNeural",
+ "frases": [
+  {
+   "i": 0,
+   "txt": "Formiga não anda em fila à toa. Ela segue um cheiro.",
+   "t0": 0.4,
+   "t1": 3.836
+  },
+  {
+   "i": 1,
+   "txt": "A que acha comida volta pro ninho marcando o chão com feromônio.",
+   "t0": 4.366,
+   "t1": 8.326
+  },
+  {
+   "i": 2,
+   "txt": "As outras seguem com as antenas, e cada uma reforça o rastro.",
+   "t0": 8.836,
+   "t1": 12.783
+  },
+  {
+   "i": 3,
+   "txt": "Já seguiu uma fila dessas até o fim?",
+   "t0": 13.473,
+   "t1": 15.887
+  }
+ ]
+}

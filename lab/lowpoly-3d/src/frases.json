@@ -1,0 +1,37 @@
+{
+ "dur": 17.130625,
+ "estimado": false,
+ "voz": "pt-BR-FranciscaNeural",
+ "frases": [
+  {
+   "i": 0,
+   "txt": "O sapo usa os olhos pra engolir.",
+   "t0": 0.4,
+   "t1": 2.519
+  },
+  {
+   "i": 1,
+   "txt": "Quando pega um inseto, os olhos afundam pra dentro da boca.",
+   "t0": 2.799,
+   "t1": 6.412
+  },
+  {
+   "i": 2,
+   "txt": "Lá dentro, eles empurram a comida pra garganta.",
+   "t0": 6.772,
+   "t1": 9.698
+  },
+  {
+   "i": 3,
+   "txt": "Sem esse empurrão, ele precisa engolir quase o dobro de vezes.",
+   "t0": 10.038,
+   "t1": 13.843
+  },
+  {
+   "i": 4,
+   "txt": "Já viu um sapo fazendo essa cara?",
+   "t0": 14.163,
+   "t1": 16.344
+  }
+ ]
+}

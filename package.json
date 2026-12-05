@@ -1,0 +1,16 @@
+{
+  "name": "reels-em-codigo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reels verticais (1080x1920) feitos inteiramente em código: motor de animação em Node + canvas, trilha sintetizada em numpy, mix e mux com ffmpeg.",
+  "license": "MIT",
+  "author": "Tales Santiago",
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1"
+  },
+  "optionalDependencies": {
+    "playwright-core": "^1.63.0",
+    "three": "^0.187.0"
+  }
+}

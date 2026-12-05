@@ -1,0 +1,56 @@
+# dependências e caches
+node_modules
+__pycache__/
+*.pyc
+.venv/
+venv/
+.cache/
+.DS_Store
+
+# saída de render (frames, segmentos, mixes, vídeos)
+build/
+frames/
+out/
+*.mp4
+*.mov
+*.webm
+*.gif
+
+# áudio (narração, amostras de voz, mixes)
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.aiff
+*.ogg
+*.opus
+
+# modelos (Piper, whisper.cpp, Kokoro etc.)
+modelos/
+*.onnx
+*.onnx.json
+*.bin
+*.ggml
+*.gguf
+*.pt
+*.safetensors
+
+# material de acervo de terceiros (cada um coloca o seu localmente)
+exemplos/*/acervo/*
+!exemplos/*/acervo/README.md
+assets-zip/
+
+# fontes tipográficas (não redistribuídas; ver engine/fontes.js)
+*.ttf
+*.otf
+*.ttc
+*.woff
+*.woff2
+
+# segredos e configuração local
+.env
+.env.*
+*.key
+*.pem
+secrets*
+*.log

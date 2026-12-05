@@ -1,0 +1,48 @@
+{
+ "dur": 23.36,
+ "estimado": true,
+ "frases": [
+  {
+   "i": 0,
+   "txt": "Gente, o ganso aqui de casa acha que é segurança.",
+   "t0": 0.5,
+   "t1": 3.68
+  },
+  {
+   "i": 1,
+   "txt": "Passa o carteiro... ele grita.",
+   "t0": 4.1,
+   "t1": 6.517
+  },
+  {
+   "i": 2,
+   "txt": "Cai uma folha... ele grita.",
+   "t0": 6.937,
+   "t1": 9.187
+  },
+  {
+   "i": 3,
+   "txt": "Bate um vento... ele grita.",
+   "t0": 9.607,
+   "t1": 11.857
+  },
+  {
+   "i": 4,
+   "txt": "E isso vem de longe: dizem que, em Roma, uns gansos acordaram os soldados quando o inimigo subiu de noite.",
+   "t0": 12.277,
+   "t1": 18.937
+  },
+  {
+   "i": 5,
+   "txt": "Os cachorros?... Dormiram.",
+   "t0": 19.357,
+   "t1": 21.273
+  },
+  {
+   "i": 6,
+   "txt": "O seu também é desses?",
+   "t0": 21.693,
+   "t1": 22.86
+  }
+ ]
+}

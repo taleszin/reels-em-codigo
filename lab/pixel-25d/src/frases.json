@@ -1,0 +1,37 @@
+{
+ "dur": 18.383125,
+ "estimado": false,
+ "voz": "pt-BR-FranciscaNeural",
+ "frases": [
+  {
+   "i": 0,
+   "txt": "Vaga-lume pisca pra paquerar.",
+   "t0": 0.4,
+   "t1": 2.33
+  },
+  {
+   "i": 1,
+   "txt": "O macho voa piscando num ritmo que só a espécie dele usa.",
+   "t0": 3.01,
+   "t1": 6.744
+  },
+  {
+   "i": 2,
+   "txt": "A fêmea fica no mato e, se reconhece o código, responde no tempo certo.",
+   "t0": 7.404,
+   "t1": 11.856
+  },
+  {
+   "i": 3,
+   "txt": "Aí ele desce até ela.",
+   "t0": 12.796,
+   "t1": 14.375
+  },
+  {
+   "i": 4,
+   "txt": "Já viu vaga-lume no seu quintal?",
+   "t0": 15.295,
+   "t1": 17.596
+  }
+ ]
+}

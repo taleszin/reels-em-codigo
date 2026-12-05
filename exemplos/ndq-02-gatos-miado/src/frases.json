@@ -1,0 +1,36 @@
+{
+ "dur": 16.703063,
+ "estimado": false,
+ "frases": [
+  {
+   "i": 0,
+   "txt": "Gato quase não mia pra outro gato. Só pra você.",
+   "t0": 0.414,
+   "t1": 3.846
+  },
+  {
+   "i": 1,
+   "txt": "O miado começa no filhote, chamando a mãe.",
+   "t0": 4.19,
+   "t1": 7.27
+  },
+  {
+   "i": 2,
+   "txt": "Depois de grande, entre gatos é rabo em pé e nariz com nariz.",
+   "t0": 7.27,
+   "t1": 11.53
+  },
+  {
+   "i": 3,
+   "txt": "O miado fica pra gente.",
+   "t0": 11.53,
+   "t1": 12.9
+  },
+  {
+   "i": 4,
+   "txt": "Conta aqui: o seu mia pedindo o quê?",
+   "t0": 13.98,
+   "t1": 16.216
+  }
+ ]
+}

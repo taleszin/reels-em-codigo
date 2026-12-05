@@ -1,0 +1,31 @@
+{
+ "dur": 17.224792,
+ "estimado": false,
+ "voz": "pt-BR-FranciscaNeural",
+ "frases": [
+  {
+   "i": 0,
+   "txt": "A lagartixa solta o próprio rabo pra fugir.",
+   "t0": 0.4,
+   "t1": 3.185
+  },
+  {
+   "i": 1,
+   "txt": "E o rabo fica se mexendo no chão, distraindo quem ia pegar ela.",
+   "t0": 3.615,
+   "t1": 7.641
+  },
+  {
+   "i": 2,
+   "txt": "Depois ele cresce de novo, mas diferente: sem ossinhos, só um tubo de cartilagem.",
+   "t0": 8.201,
+   "t1": 13.584
+  },
+  {
+   "i": 3,
+   "txt": "Já viu um rabo desses pulando aí?",
+   "t0": 14.174,
+   "t1": 16.418
+  }
+ ]
+}
